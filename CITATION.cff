@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it."
+type: dataset
+authors:
+- family-names: Guðmunds Fanneyjar
+  given-names: Axel Gauti
+  orcid: https://orcid.org/0009-0001-5927-9136
+version: 1.0.0
+title: "On The Emergence of Flow"
+doi: 10.5281/zenodo.16838202
+date-released: 2025-08-14
+repository-code: "https://github.com/TheNeolithicSubjectUnravels/OnTheEmergenceOfFlow"
+license: "CC-BY-SA-4.0"
+
+preferred-citation:
+  type: article
+  authors:
+  - family-names: Guðmunds Fanneyjar
+    given-names: Axel Gauti
+    orcid: https://orcid.org/0009-0001-5927-9136
+  title: "On The Emergence of Flow"
+  date-released: 2025-08-14
+  url: "https://github.com/TheNeolithicSubjectUnravels/OnTheEmergenceOfFlow/tree/v1.0.0"
+  doi: 10.5281/zenodo.16838202
+
+references:
+  - type: article
+    title: "Scarcity as a Driver of Conflict"
+    authors:
+      - family-names: Guðmunds Fanneyjar
+        given-names: Axel Gauti
+    year: 2025
+    url: "https://github.com/TheNeolithicSubjectUnravels/OnTheEmergenceOfFlow/blob/v1.0.0/papers/01-driver-scarcity/paper/Scarcity_as_a_Driver_of_Conflict.pdf"
+  - type: article
+    title: "Second-Order Constraints: Invisible Limits on Awareness and Change"
+    authors:
+      - family-names: Guðmunds Fanneyjar
+        given-names: Axel Gauti
+        orcid: https://orcid.org/0009-0001-5927-9136
+    year: 2025
+    url: "https://github.com/TheNeolithicSubjectUnravels/OnTheEmergenceOfFlow/blob/v1.0.0/papers/02-constraints-second-order/paper/Second-Order_Constraints_Invisible_Limits_on_Awareness_and_Change.pdf"
+  - type: article
+    title: "Emergent Flow at the Edge of Scarcity and Constraint"
+    authors:
+      - family-names: Guðmunds Fanneyjar
+        given-names: Axel Gauti
+        orcid: https://orcid.org/0009-0001-5927-9136
+    year: 2025
+    url: "https://github.com/TheNeolithicSubjectUnravels/OnTheEmergenceOfFlow/blob/v1.0.0/papers/03-bridge-emergent-flow/paper/Emergent_Flow_at_the_Edge_of_Scarcity_and_Constraint.pdf"
